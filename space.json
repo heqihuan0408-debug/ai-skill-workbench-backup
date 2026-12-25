@@ -1,0 +1,13 @@
+{
+  "description": "AI Skill 工作台：295 个 Agent Skill 数据快照（2026-12-06），七个栏目浏览、搜索与详情。",
+  "entry": "client/dist/index.html",
+  "name": "AI Skill 工作台",
+  "platformVersion": 33,
+  "runtime": "typescript",
+  "slug": "ai-skill-gong-zuo-tai",
+  "targets": [
+    "mobile",
+    "desktop",
+    "widget"
+  ]
+}
